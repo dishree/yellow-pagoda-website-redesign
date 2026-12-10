@@ -1,10 +1,14 @@
-import ButtonLink from "../components/ButtonLink";
+import FeatureSection from "../components/FeatureSection";
+import Hero from "../components/Hero";
+import { HOME_SECTIONS } from "../lib/home-content";
 
 export default function Home() {
   return (
-    <section className="px-5 py-24">
-      <h1 className="mb-6 font-serif text-6xl">Yellow Pagoda Hotel</h1>
-      <ButtonLink href="/">Home</ButtonLink>
-    </section>
+    <>
+      <Hero />
+      {HOME_SECTIONS.map((section, index) => (
+        <FeatureSection key={section.id} {...section} reverse={index % 2 === 0} />
+      ))}
+    </>
   );
 }
