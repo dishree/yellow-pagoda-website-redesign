@@ -21,7 +21,12 @@ export const metadata: Metadata = {
   },
   description:
     "Rooms, dining and event spaces at Yellow Pagoda Hotel in Kantipath, Kathmandu.",
+  icons: {
+    icon: "/yph_logo.png",
+    apple: "/yph_logo.png",
+  },
 };
+
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
