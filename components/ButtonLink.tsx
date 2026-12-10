@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "../i18n/navigation";
 
 const VARIANTS = {
   gold: "bg-gold text-heritage hover:bg-ivory",

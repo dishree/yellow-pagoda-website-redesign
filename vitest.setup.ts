@@ -4,8 +4,24 @@ import { createElement } from "react";
 import { afterEach, vi } from "vitest";
 
 vi.mock("./i18n/navigation", () => ({
-  Link: ({ href, children, ...props }: { href: string; children: React.ReactNode }) =>
-    createElement("a", { href, ...props }, children),
+  Link: ({
+    href,
+    locale,
+    children,
+    ...props
+  }: {
+    href: string;
+    locale?: string;
+    children?: React.ReactNode;
+    [key: string]: unknown;
+  }) =>
+    createElement(
+      "a",
+      { href: locale && locale !== "en" ? `/${locale}${href}` : href, ...props },
+      children,
+    ),
+  usePathname: vi.fn(() => "/"),
+  useRouter: vi.fn(() => ({ replace: vi.fn() })),
 }));
 
 afterEach(cleanup);
