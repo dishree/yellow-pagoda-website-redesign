@@ -9,8 +9,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-dm-sans);
-  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-dm-sans), var(--font-noto-sans), sans-serif;
+  --font-serif: var(--font-cormorant), var(--font-noto-serif), serif;
 }
 
 :focus-visible {

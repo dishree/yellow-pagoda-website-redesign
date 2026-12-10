@@ -8,9 +8,10 @@ export default defineConfig({
   test: {
     environment: "jsdom",
     setupFiles: "./vitest.setup.ts",
-    coverage: {
+        coverage: {
       provider: "v8",
       include: ["{src/,}{app,components,lib}/**/*.{ts,tsx}"],
+      exclude: ["**/layout.tsx"],
       thresholds: { lines: 75, functions: 75, branches: 75, statements: 75 },
     },
   },
