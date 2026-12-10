@@ -3,6 +3,21 @@
   "Metadata": {
     "title": "Yellow Pagoda Hotel | Kathmandu, Nepal",
     "description": "Rooms, dining and event spaces at Yellow Pagoda Hotel in Kantipath, Kathmandu."
+  },  "Nav": {
+    "logoAlt": "Yellow Pagoda Hotel home",
+    "main": "Main",
+    "menu": "Menu",
+    "close": "Close",
+    "bookNow": "Book Now",
+    "language": "Language",
+    "links": {
+      "stay": "Stay",
+      "dining": "Dining",
+      "events": "Events",
+      "discover": "Discover",
+      "story": "Our Story",
+      "contact": "Contact"
+    }
   },
   "Home": {
     "hero": {

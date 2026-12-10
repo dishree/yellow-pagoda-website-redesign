@@ -11,6 +11,7 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing } from "../../i18n/routing";
 import "../globals.css";
+import Header from "../../components/Header";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -61,6 +62,7 @@ export default async function LocaleLayout({
           >
             {t("skipToContent")}
           </a>
+          <Header />
           <main id="main">{children}</main>
         </NextIntlClientProvider>
       </body>
