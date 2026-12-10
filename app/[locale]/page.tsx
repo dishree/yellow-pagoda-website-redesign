@@ -1,6 +1,6 @@
-import FeatureSection from "../components/FeatureSection";
-import Hero from "../components/Hero";
-import { HOME_SECTIONS } from "../lib/home-content";
+import FeatureSection from "../../components/FeatureSection";
+import Hero from "../../components/Hero";
+import { HOME_SECTIONS } from "../../lib/home-content";
 
 export default function Home() {
   return (

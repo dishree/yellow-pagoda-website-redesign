@@ -1,0 +1,47 @@
+{
+  "Common": { "skipToContent": "Skip to content" },
+  "Metadata": {
+    "title": "Yellow Pagoda Hotel | Kathmandu, Nepal",
+    "description": "Rooms, dining and event spaces at Yellow Pagoda Hotel in Kantipath, Kathmandu."
+  },
+  "Home": {
+    "hero": {
+      "imageAlt": "Front entrance of Yellow Pagoda Hotel",
+      "eyebrow": "Yellow Pagoda Hotel · Est. 1971",
+      "titleLead": "A Legacy of",
+      "titleEmphasis": "Hospitality",
+      "tagline": "In the heart of Kathmandu. At the heart of your journey.",
+      "cta": "Reserve your stay"
+    },
+    "sections": {
+      "welcome": {
+        "title": "A Kathmandu original.",
+        "text": "Since 1971, Yellow Pagoda Hotel has been part of Kathmandu’s story, from our home in Kantipath.",
+        "actions": { "story": "Discover our story" }
+      },
+      "stay": {
+        "title": "Your own corner of Kathmandu.",
+        "text": "Our signature Pagoda Suite pairs a king-sized bedroom with an intimate seating area and a private jacuzzi.",
+        "imageAlt": "Pagoda Suite with seating area and jacuzzi",
+        "actions": { "rooms": "Explore all rooms" }
+      },
+      "events": {
+        "title": "An occasion worth gathering for.",
+        "text": "Weddings, family celebrations and conferences, with spaces and arrangements shaped around your occasion.",
+        "imageAlt": "Shashikala Smriti Hall set with round tables",
+        "actions": { "spaces": "View event spaces", "enquire": "Enquire about an event" }
+      },
+      "dining": {
+        "title": "A generous table.",
+        "text": "Settle into Kailash Restaurant for multi-cuisine dining, shared conversation and a warm welcome.",
+        "imageAlt": "Dining room at Kailash Restaurant",
+        "actions": { "dining": "Discover dining" }
+      },
+      "discover": {
+        "title": "The city is on your doorstep.",
+        "text": "Find us in Kantipath, Jamal, with Durbar Marg and Thamel close at hand.",
+        "actions": { "explore": "Explore Kathmandu" }
+      }
+    }
+  }
+}
