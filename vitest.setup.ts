@@ -21,6 +21,7 @@ vi.mock("./i18n/navigation", () => ({
       children,
     ),
   usePathname: vi.fn(() => "/"),
+  useRouter: vi.fn(() => ({ replace: vi.fn() })),
 }));
 
 afterEach(cleanup);

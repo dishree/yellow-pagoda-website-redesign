@@ -1,7 +1,7 @@
 import { fireEvent, screen } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import Header from "../components/Header";
-import { usePathname } from "../i18n/navigation";
+import { usePathname, useRouter } from "../i18n/navigation";
 import { NAV_LINKS } from "../lib/navigation";
 import en from "../messages/en.json";
 import ne from "../messages/ne.json";
@@ -31,12 +31,22 @@ describe("Header", () => {
     expect(screen.getByRole("link", { name: "Stay" })).not.toHaveAttribute("aria-current");
   });
 
-  it("switches language while staying on the same page", () => {
+    it("changes language from the dropdown, staying on the same page", () => {
+    const replace = vi.fn();
+    vi.mocked(useRouter).mockReturnValue({ replace } as unknown as ReturnType<typeof useRouter>);
     vi.mocked(usePathname).mockReturnValue("/stay");
     renderWithIntl(<Header />);
-    expect(screen.getByRole("link", { name: "English" })).toHaveAttribute("href", "/stay");
-    expect(screen.getByRole("link", { name: "English" })).toHaveAttribute("aria-current", "true");
-    expect(screen.getByRole("link", { name: "नेपाली" })).toHaveAttribute("href", "/ne/stay");
+
+    const select = screen.getByRole("combobox", { name: "Language" });
+    expect(select).toHaveValue("en");
+
+    fireEvent.change(select, { target: { value: "ne" } });
+    expect(replace).toHaveBeenCalledWith("/stay", { locale: "ne" });
+  });
+
+  it("shows Nepali as the selected language on the Nepali site", () => {
+    renderWithIntl(<Header />, "ne");
+    expect(screen.getByRole("combobox", { name: "भाषा" })).toHaveValue("ne");
   });
 
   it("opens and closes the mobile menu", () => {

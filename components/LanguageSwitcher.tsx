@@ -1,35 +1,38 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { Link, usePathname } from "../i18n/navigation";
+import { useId } from "react";
+import { usePathname, useRouter } from "../i18n/navigation";
 
 const LANGUAGES = [
-  { code: "en", label: "EN", name: "English" },
-  { code: "ne", label: "नेपाली", name: "नेपाली" },
+  { code: "en", name: "English" },
+  { code: "ne", name: "नेपाली" },
 ] as const;
 
 export default function LanguageSwitcher() {
   const t = useTranslations("Nav");
-  const current = useLocale();
+  const locale = useLocale();
   const pathname = usePathname();
+  const router = useRouter();
+  const id = useId();
 
   return (
-    <ul aria-label={t("language")} className="flex gap-4 py-3 text-sm lg:py-0">
-      {LANGUAGES.map(({ code, label, name }) => (
-        <li key={code}>
-          <Link
-            href={pathname}
-            locale={code}
-            lang={code}
-            hrefLang={code}
-            aria-label={name}
-            aria-current={code === current ? "true" : undefined}
-            className="border-b-2 border-transparent py-1 hover:text-gold aria-[current=true]:border-gold aria-[current=true]:text-gold"
-          >
-            {label}
-          </Link>
-        </li>
-      ))}
-    </ul>
+    <div className="py-3 lg:py-0">
+      <label htmlFor={id} className="sr-only">
+        {t("language")}
+      </label>
+            <select
+        id={id}
+        value={locale}
+        onChange={(event) => router.replace(pathname, { locale: event.target.value })}
+        className="min-h-11 w-24 cursor-pointer bg-transparent text-sm text-ivory hover:text-gold lg:min-h-0"
+      >
+        {LANGUAGES.map(({ code, name }) => (
+          <option key={code} value={code} lang={code} className="bg-heritage text-ivory">
+            {name}
+          </option>
+        ))}
+      </select>
+    </div>
   );
 }
