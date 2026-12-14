@@ -77,4 +77,61 @@ describe("Header", () => {
     fireEvent.keyDown(screen.getByRole("navigation"), { key: "Escape" });
     expect(screen.getByRole("button", { name: "Menu" })).toBeInTheDocument();
   });
+    it("shows the rooms when hovering Stay, and hides them when the pointer leaves the header", () => {
+    renderWithIntl(<Header />);
+    expect(screen.queryByRole("link", { name: "Pagoda Suite" })).not.toBeInTheDocument();
+
+    fireEvent.mouseEnter(screen.getByRole("link", { name: "Stay" }).closest("li")!);
+    expect(screen.getByRole("link", { name: "Pagoda Suite" })).toHaveAttribute(
+      "href",
+      "/stay/pagoda-suite",
+    );
+    expect(screen.getByRole("link", { name: "All rooms & suites" })).toHaveAttribute("href", "/stay");
+
+    fireEvent.mouseLeave(screen.getByRole("banner"));
+    expect(screen.queryByRole("link", { name: "Pagoda Suite" })).not.toBeInTheDocument();
+  });
+
+    it("keeps the menu open while the pointer is still inside the header", () => {
+    renderWithIntl(<Header />);
+    const item = screen.getByRole("link", { name: "Stay" }).closest("li")!;
+    fireEvent.mouseEnter(item);
+    const room = screen.getByRole("link", { name: "Pagoda Suite" });
+
+    // The pointer moves from the Stay link into the menu panel
+    fireEvent.mouseLeave(item, { relatedTarget: room });
+    expect(room).toBeInTheDocument();
+  });
+
+  it("closes the menu when the pointer moves to a link without one", () => {
+    renderWithIntl(<Header />);
+    fireEvent.mouseEnter(screen.getByRole("link", { name: "Stay" }).closest("li")!);
+    fireEvent.mouseEnter(screen.getByRole("link", { name: "Dining" }).closest("li")!);
+    expect(screen.queryByRole("link", { name: "Pagoda Suite" })).not.toBeInTheDocument();
+  });
+
+  it("opens the menu with the keyboard, and closes it when focus leaves", () => {
+    renderWithIntl(<Header />);
+    const stay = screen.getByRole("link", { name: "Stay" });
+    fireEvent.focus(stay);
+    const room = screen.getByRole("link", { name: "Pagoda Suite" });
+
+    fireEvent.blur(stay, { relatedTarget: room });
+    expect(room).toBeInTheDocument();
+    fireEvent.blur(stay, { relatedTarget: document.body });
+    expect(screen.queryByRole("link", { name: "Pagoda Suite" })).not.toBeInTheDocument();
+  });
+
+  it("closes the menu on Escape", () => {
+    renderWithIntl(<Header />);
+    fireEvent.mouseEnter(screen.getByRole("link", { name: "Stay" }).closest("li")!);
+    fireEvent.keyDown(screen.getByRole("banner"), { key: "Escape" });
+    expect(screen.queryByRole("link", { name: "Pagoda Suite" })).not.toBeInTheDocument();
+  });
+
+    it("lists Nepali room names in the menu on the Nepali site", () => {
+    renderWithIntl(<Header />, "ne");
+    fireEvent.mouseEnter(screen.getByRole("link", { name: "बसाइ" }).closest("li")!);
+    expect(screen.getByRole("link", { name: "प्यागोडा सुइट" })).toBeInTheDocument();
+  });
 });
