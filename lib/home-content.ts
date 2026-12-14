@@ -12,7 +12,7 @@ export const HOME_SECTIONS: HomeSection[] = [
   {
     id: "stay",
     tone: "heritage",
-    imageSrc: "/images/pagoda-suite.jpg",
+    imageSrc: "/images/rooms/pagoda-suite.jpg",
     actions: [{ id: "rooms", href: "/stay" }],
   },
   {

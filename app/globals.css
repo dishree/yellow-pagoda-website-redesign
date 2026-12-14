@@ -18,8 +18,8 @@
   outline-offset: 3px;
 }
 
-/* Stepped "pagoda roofline" edge, used on photographs */
+/* Stepped "pagoda roofline" edge, used on photographs
 @utility pagoda-top {
   clip-path: polygon(0 24px, 12% 24px, 12% 12px, 28% 12px, 28% 0, 72% 0,
     72% 12px, 88% 12px, 88% 24px, 100% 24px, 100% 100%, 0 100%);
-}
+} */

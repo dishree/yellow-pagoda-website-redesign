@@ -35,7 +35,7 @@ export default function FeatureSection({
           </div>
         </div>
         {imageSrc && (
-          <div className="pagoda-top relative aspect-4/3">
+          <div className="relative aspect-4/3">
             <Image
               src={imageSrc}
               alt={t("imageAlt")}

@@ -25,7 +25,7 @@ export default function RoomDetail({ room }: { room: Room }) {
         intro={t("detailIntro")}
       />
 
-      <div className="pagoda-top relative aspect-4/3 lg:aspect-21/9">
+      <div className="relative aspect-4/3 lg:aspect-21/9">
         <Image
           src={room.image}
           alt={t("imageAlt", { name })}
