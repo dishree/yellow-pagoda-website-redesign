@@ -58,5 +58,40 @@
         "actions": { "explore": "Explore Kathmandu" }
       }
     }
+  },
+
+  "Stay": {
+    "metaTitle": "Rooms & Suites | Yellow Pagoda Hotel",
+    "metaDescription": "Explore the room categories at Yellow Pagoda Hotel in Kantipath, Kathmandu.",
+    "roomMetaTitle": "{name} | Yellow Pagoda Hotel",
+    "breadcrumb": "Stay",
+    "eyebrow": "Stay / Rooms & suites",
+    "titleLead": "At home in",
+    "titleEmphasis": "Kathmandu.",
+    "intro": "From Deluxe Rooms to the Pagoda Suite, Find the stay that suits your journey.",
+    "collection": "The collection / {count} room categories",
+    "moreWays": "More ways to stay",
+    "discoverRoom": "Discover room",
+    "viewRoom": "View room",
+    "disclaimer": "Room dimensions, occupancy, rates and inclusions are confirmed by the hotel at booking. No live rates are shown.",
+    "imageAlt": "Inside the {name}",
+    "detailIntro": "A Yellow Pagoda welcome. A place to make your own.",
+    "yourRoom": "Your room in Kathmandu",
+    "settleIn": "Settle into your city stay.",
+    "featuresHeading": "Room features",
+    "detailsHeading": "Room details",
+    "size": "Size",
+    "sizeValue": "{size} m²",
+    "occupancy": "Sleeps",
+    "occupancyValue": "{count, plural, one {# guest} other {# guests}}",
+    "beds": "Beds",
+    "toBeConfirmed": "Bed configuration and occupancy are to be confirmed by the hotel.",
+    "planEyebrow": "Plan your stay",
+    "planTitle": "Your Kathmandu chapter begins here.",
+    "planText": "Select your dates to continue to room reservations. Rates, occupancy and availability require confirmation.",
+    "checkDates": "Check dates",
+    "allRooms": "All rooms & suites",
+    "eventNote": "For a celebration or conference, please use our separate event enquiry.",
+    "planEvent": "Plan an event"
   }
 }
