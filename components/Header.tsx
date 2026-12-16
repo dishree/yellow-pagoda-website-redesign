@@ -28,16 +28,13 @@ export default function Header() {
       onKeyDown={(event) => event.key === "Escape" && closeAll()}
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-5 lg:px-10">
-        <Link href="/" onClick={closeAll}>
-          <Image
-            src="/images/logo.png"
-            alt={t("logoAlt")}
-            width={66}
-            height={56}
-            loading="eager"
-          />
+        <Link href="/" onClick={closeAll} className="flex items-center gap-3">
+          <Image src="/images/logo.png" alt={t("logoAlt")} width={66} height={56} loading="eager" />
+          <span className="hidden text-xs xl:block">
+            <b className="block uppercase tracking-widest">{t("place")}</b>
+            <span className="text-gold">{t("welcoming")}</span>
+          </span>
         </Link>
-
         <div className="flex items-center gap-4 lg:gap-8">
           <nav
             id="main-nav"
