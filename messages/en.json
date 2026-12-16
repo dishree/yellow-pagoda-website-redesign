@@ -1,9 +1,12 @@
 {
-  "Common": { "skipToContent": "Skip to content" },
+  "Common": {
+    "skipToContent": "Skip to content"
+  },
   "Metadata": {
     "title": "Yellow Pagoda Hotel | Kathmandu, Nepal",
     "description": "Rooms, dining and event spaces at Yellow Pagoda Hotel in Kantipath, Kathmandu."
-  },  "Nav": {
+  },
+  "Nav": {
     "logoAlt": "Yellow Pagoda Hotel home",
     "main": "Main",
     "menu": "Menu",
@@ -11,6 +14,7 @@
     "bookNow": "Book Now",
     "language": "Language",
     "links": {
+      "home": "Home",
       "stay": "Stay",
       "dining": "Dining",
       "events": "Events",
@@ -21,42 +25,167 @@
   },
   "Home": {
     "hero": {
-      "imageAlt": "Front entrance of Yellow Pagoda Hotel",
-      "eyebrow": "Yellow Pagoda Hotel · Est. 1971",
-      "titleLead": "A Legacy of",
-      "titleEmphasis": "Hospitality",
-      "tagline": "In the heart of Kathmandu. At the heart of your journey.",
-      "cta": "Reserve your stay"
+      "eyebrow": "Yellow Pagoda Hotel / Est. 1971",
+      "titleA": "A Legacy of",
+      "titleB": "Hospitality",
+      "sub1": "In the heart of Kathmandu.",
+      "sub2": "At the heart of your journey.",
+      "cta": "Reserve your stay",
+      "place": "Kantipath · Jamal · Kathmandu"
     },
-    "sections": {
-      "welcome": {
-        "title": "A Kathmandu original.",
-        "text": "Since 1971, Yellow Pagoda Hotel has been part of Kathmandu’s story, from our home in Kantipath.",
-        "actions": { "story": "Discover our story" }
-      },
-      "stay": {
-        "title": "Your own corner of Kathmandu.",
-        "text": "Our signature Pagoda Suite pairs a king-sized bedroom with an intimate seating area and a private jacuzzi.",
-        "imageAlt": "Pagoda Suite with seating area and jacuzzi",
-        "actions": { "rooms": "Explore all rooms" }
-      },
-      "events": {
-        "title": "An occasion worth gathering for.",
-        "text": "Weddings, family celebrations and conferences, with spaces and arrangements shaped around your occasion.",
-        "imageAlt": "Shashikala Smriti Hall set with round tables",
-        "actions": { "spaces": "View event spaces", "enquire": "Enquire about an event" }
-      },
-      "dining": {
-        "title": "A generous table.",
-        "text": "Settle into Kailash Restaurant for multi-cuisine dining, shared conversation and a warm welcome.",
-        "imageAlt": "Dining room at Kailash Restaurant",
-        "actions": { "dining": "Discover dining" }
-      },
-      "discover": {
-        "title": "The city is on your doorstep.",
-        "text": "Find us in Kantipath, Jamal, with Durbar Marg and Thamel close at hand.",
-        "actions": { "explore": "Explore Kathmandu" }
+    "bookingBar": {
+      "label": "Your stay",
+      "title": "Make yourself at home.",
+      "checkIn": "Check-in",
+      "checkOut": "Check-out",
+      "guests": "Guests",
+      "submit": "Check availability",
+      "guestsValue": "2 adults · 1 room"
+    },
+    "story": {
+      "eyebrow": "Namaste. Welcome to Yellow Pagoda.",
+      "titleA": "A Kathmandu",
+      "titleEm": "original.",
+      "titleB": "A welcome that endures.",
+      "year": "1971",
+      "p1": "Since 1971, Yellow Pagoda Hotel has been part of Kathmandu's story. From our home in Kantipath, the city's culture, commerce and everyday life unfold just beyond the door.",
+      "p2": "Reimagined in 2011 and reopened in 2013, the hotel brings its longstanding welcome into the present.",
+      "cta": "Discover our story",
+      "established": "Established 1971 / Kathmandu, Nepal",
+      "alt": "The entrance of Yellow Pagoda Hotel in Kantipath, Kathmandu"
+    },
+    "rooms": {
+      "title": "Your own corner of Kathmandu.",
+      "all": "Explore all rooms",
+      "eyebrow": "Stay",
+      "signature": "Our signature suite",
+      "view": "View room",
+      "prev": "Previous room",
+      "next": "Next room",
+      "drag": "Drag to explore",
+      "items": {
+        "pagoda": {
+          "nameA": "Pagoda",
+          "nameEm": "Suite",
+          "blurb": "Our signature suite pairs a king-sized bedroom with an intimate seating area and a private jacuzzi.",
+          "alt": "Pagoda Suite with seating area and jacuzzi"
+        },
+        "business": {
+          "nameA": "Business",
+          "nameEm": "Suite",
+          "blurb": "A suite with a separate living area and a workspace for time away that balances business and rest.",
+          "alt": "Business Suite bedroom"
+        },
+        "twin": {
+          "nameA": "Deluxe",
+          "nameEm": "Twin",
+          "blurb": "Twin beds and a calm, comfortable setting for travelling companions, family and colleagues.",
+          "alt": "Deluxe Twin room"
+        }
       }
+    },
+    "events": {
+      "eyebrow": "Gather",
+      "titleA": "An occasion",
+      "titleB": "worth",
+      "titleEm": "gathering",
+      "titleC": "for.",
+      "body": "Weddings, family celebrations and conferences. Bring people together in the heart of Kathmandu, with spaces and arrangements shaped around your occasion.",
+      "cta": "Plan an event",
+      "have": "Already have a date? Enquire about your event",
+      "halls": {
+        "shashikala": "Shashikala Smriti Hall",
+        "ganesh": "Ganesh Hall",
+        "everest": "Everest Board Meeting"
+      },
+      "alt": "Banquet hall set with tables and chairs"
+    },
+    "dining": {
+      "eyebrow": "Dine",
+      "titleA": "Good company.",
+      "titleB": "A",
+      "titleEm": "generous",
+      "titleC": "table.",
+      "body": "Settle into Kailash Restaurant for multi-cuisine dining, shared conversation and a warm welcome at the table.",
+      "cta": "Discover dining",
+      "altRestaurant": "Kailash Restaurant dining room",
+      "altBar": "The bar at Yellow Pagoda Hotel"
+    },
+    "services": {
+      "eyebrow": "At your service",
+      "title": "The details, taken care of.",
+      "cta": "Ask our team",
+      "items": {
+        "arrive": {
+          "title": "Arrive with ease",
+          "body": "Airport pickup and drop-off can be arranged with the hotel."
+        },
+        "connected": {
+          "title": "Stay connected",
+          "body": "Wi-Fi and workspaces for the business of being away."
+        },
+        "valley": {
+          "title": "Explore the valley",
+          "body": "Speak to the team about transport and Kathmandu tours."
+        }
+      }
+    },
+    "discover": {
+      "eyebrow": "Discover",
+      "titleA": "The city is",
+      "titleB": "on your doorstep.",
+      "body": "Find us in Kantipath, Jamal, with Durbar Marg and Thamel close at hand. Step out into a city of courtyards, sacred sites and living traditions.",
+      "cta": "Explore Kathmandu",
+      "places": {
+        "thamel": {
+          "name": "Thamel & Durbar Marg",
+          "note": "Neighbourhoods, shops and city life"
+        },
+        "durbar": {
+          "name": "Kathmandu Durbar Square",
+          "note": "Courtyards, temples and Newar architecture"
+        },
+        "swayambhu": {
+          "name": "Swayambhunath",
+          "note": "A sacred stupa above the Kathmandu Valley"
+        }
+      }
+    },
+    "guests": {
+      "eyebrow": "Guest voices",
+      "quoteA": "“Nice hotel with",
+      "quoteEm": "spacious rooms",
+      "quoteB": "and clean bathroom facilities.”",
+      "author": "Padmanabhan C · India",
+      "note": "Guest comment published on the Yellow Pagoda Hotel website."
+    },
+    "finalCta": {
+      "eyebrow": "Your next chapter in Kathmandu",
+      "titleA": "Some places",
+      "titleEm": "stay with you.",
+      "book": "Book your stay",
+      "enquire": "Enquire about an event"
     }
+  },
+  "Footer": {
+    "address": "Kantipath, Jamal, Kathmandu, Nepal",
+    "tagline": "A Kathmandu welcome, since 1971.",
+    "explore": "Explore",
+    "hotel": "The hotel",
+    "touch": "Get in touch",
+    "links": {
+      "rooms": "Rooms & suites",
+      "dining": "Dining",
+      "events": "Events & celebrations",
+      "discover": "Discover Kathmandu",
+      "story": "Our story",
+      "contact": "Contact & directions",
+      "enquiry": "Event enquiry",
+      "reservations": "Room reservations"
+    },
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "rights": "© 2026 Yellow Pagoda Hotel. All rights reserved.",
+    "policies": "Hotel policies"
   }
 }

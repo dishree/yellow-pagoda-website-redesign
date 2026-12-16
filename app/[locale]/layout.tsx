@@ -11,12 +11,13 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing } from "../../i18n/routing";
 import "../globals.css";
+import Footer from "../../components/Footer";
 import Header from "../../components/Header";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
   subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: ["300", "400", "500"],
   style: ["normal", "italic"],
 });
 const dmSans = DM_Sans({ variable: "--font-dm-sans", subsets: ["latin"] });
@@ -64,6 +65,7 @@ export default async function LocaleLayout({
           </a>
           <Header />
           <main id="main">{children}</main>
+          <Footer />
         </NextIntlClientProvider>
       </body>
     </html>

@@ -18,6 +18,21 @@
   outline-offset: 3px;
 }
 
+/* Sections glide into place like stations (gentle, never forced) */
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+    scroll-snap-type: none;
+  }
+}
+@utility station {
+  scroll-snap-align: start;
+}
+
 /* Stepped "pagoda roofline" edge, used on photographs */
 @utility pagoda-top {
   clip-path: polygon(0 24px, 12% 24px, 12% 12px, 28% 12px, 28% 0, 72% 0,

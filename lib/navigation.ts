@@ -1,4 +1,5 @@
 export const NAV_LINKS = [
+  { key: "home", href: "/" },
   { key: "stay", href: "/stay" },
   { key: "dining", href: "/dining" },
   { key: "events", href: "/events" },
