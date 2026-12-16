@@ -1,3 +1,4 @@
+import Footer from "../../components/Footer";
 import type { Metadata } from "next";
 import {
   Cormorant_Garamond,
@@ -64,6 +65,7 @@ export default async function LocaleLayout({
           </a>
           <Header />
           <main id="main">{children}</main>
+          <Footer />
         </NextIntlClientProvider>
       </body>
     </html>

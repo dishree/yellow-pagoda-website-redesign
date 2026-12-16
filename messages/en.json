@@ -3,8 +3,11 @@
   "Metadata": {
     "title": "Yellow Pagoda Hotel | Kathmandu, Nepal",
     "description": "Rooms, dining and event spaces at Yellow Pagoda Hotel in Kantipath, Kathmandu."
-  },  "Nav": {
+  },
+  "Nav": {
     "logoAlt": "Yellow Pagoda Hotel home",
+    "place": "Kathmandu, Nepal",
+    "welcoming": "Welcoming guests since 1971",
     "main": "Main",
     "menu": "Menu",
     "quickLinks": "Quick links",
@@ -15,6 +18,7 @@
     "bookNow": "Book Now",
     "language": "Language",
     "links": {
+      "home": "Home",
       "stay": "Stay",
       "dining": "Dining",
       "events": "Events",
@@ -31,39 +35,18 @@
       "titleEmphasis": "Hospitality",
       "tagline": "In the heart of Kathmandu. At the heart of your journey.",
       "cta": "Reserve your stay"
-    },
-    "sections": {
-      "welcome": {
-        "title": "A Kathmandu original.",
-        "text": "Since 1971, Yellow Pagoda Hotel has been part of Kathmandu’s story, from our home in Kantipath.",
-        "actions": { "story": "Discover our story" }
-      },
-      "stay": {
-        "title": "Your own corner of Kathmandu.",
-        "text": "Our signature Pagoda Suite pairs a king-sized bedroom with an intimate seating area and a private jacuzzi.",
-        "imageAlt": "Pagoda Suite with seating area and jacuzzi",
-        "actions": { "rooms": "Explore all rooms" }
-      },
-      "events": {
-        "title": "An occasion worth gathering for.",
-        "text": "Weddings, family celebrations and conferences, with spaces and arrangements shaped around your occasion.",
-        "imageAlt": "Shashikala Smriti Hall set with round tables",
-        "actions": { "spaces": "View event spaces", "enquire": "Enquire about an event" }
-      },
-      "dining": {
-        "title": "A generous table.",
-        "text": "Settle into Kailash Restaurant for multi-cuisine dining, shared conversation and a warm welcome.",
-        "imageAlt": "Dining room at Kailash Restaurant",
-        "actions": { "dining": "Discover dining" }
-      },
-      "discover": {
-        "title": "The city is on your doorstep.",
-        "text": "Find us in Kantipath, Jamal, with Durbar Marg and Thamel close at hand.",
-        "actions": { "explore": "Explore Kathmandu" }
-      }
     }
   },
-
+  "HomePage": {
+    "booking": {"title":"Make yourself at home.","checkIn":"Check-in","checkOut":"Check-out","guests":"Guests","twoAdults":"2 adults · 1 room","oneAdult":"1 adult · 1 room","check":"Check availability"},
+    "story": {"eyebrow":"Namaste. Welcome to Yellow Pagoda.","title":"A Kathmandu original. A welcome that endures.","text":"Since 1971, Yellow Pagoda Hotel has been part of Kathmandu’s story. From our home in Kantipath, the city unfolds just beyond the door.","renewed":"Reimagined in 2011 and reopened in 2013.","cta":"Discover our story","imageAlt":"Front entrance of Yellow Pagoda Hotel"},
+    "rooms": {"title":"Your own corner of Kathmandu.","all":"Explore all rooms","view":"View room","previous":"Previous room","next":"Next room"},
+    "events": {"title":"An occasion worth gathering for.","text":"Weddings, family celebrations and conferences in the heart of Kathmandu.","cta":"Plan an event","pending":"Photograph to be supplied by the hotel","halls":{"shashikala":"Shashikala Smriti Hall","ganesh":"Ganesh Hall","everest":"Everest Board Meeting"}},
+    "dining": {"title":"Good company. A generous table.","text":"Settle into Kailash Restaurant for multi-cuisine dining and a warm welcome at the table.","cta":"Discover dining","imageAlt":"Kailash Restaurant dining room","barAlt":"The hotel bar"},
+    "services": {"title":"The details, taken care of.","arrive":{"title":"Arrive with ease","text":"Airport pickup and drop-off can be arranged with the hotel."},"connected":{"title":"Stay connected","text":"Wi-Fi and workspaces for the business of being away."},"explore":{"title":"Explore the valley","text":"Speak to the team about transport and Kathmandu tours."}},
+    "discover": {"title":"The city is on your doorstep.","text":"Find us in Kantipath, Jamal, with Durbar Marg and Thamel close at hand.","cta":"Explore Kathmandu","thamel":{"title":"Thamel & Durbar Marg","text":"Neighbourhoods, shops and city life"},"durbar":{"title":"Kathmandu Durbar Square","text":"Courtyards, temples and Newar architecture"},"swayambhu":{"title":"Swayambhunath","text":"A sacred stupa above the Kathmandu Valley"}},
+    "guest": {"eyebrow":"Guest voices","source":"Guest comment published on the Yellow Pagoda Hotel website."}
+  },
   "Stay": {
     "metaTitle": "Rooms & Suites | Yellow Pagoda Hotel",
     "metaDescription": "Explore the room categories at Yellow Pagoda Hotel in Kantipath, Kathmandu.",
@@ -97,5 +80,11 @@
     "allRooms": "All rooms & suites",
     "eventNote": "For a celebration or conference, please use our separate event enquiry.",
     "planEvent": "Plan an event"
+  },
+  "Location": {"title":"Meet us in the heart of Kathmandu.","address":"Kantipath, Jamal, Kathmandu, Nepal","directions":"Open directions"},
+  "Footer": {
+    "banner":"Some places stay with you.","book":"Book your stay","enquire":"Enquire about an event","address":"Kantipath, Jamal, Kathmandu, Nepal","since":"A Kathmandu welcome, since 1971.","touch":"Get in touch","policies":"Hotel policies",
+    "explore":{"title":"Explore","rooms":"Rooms & suites","dining":"Dining","events":"Events & celebrations","discover":"Discover Kathmandu"},
+    "hotel":{"title":"The hotel","story":"Our story","contact":"Contact & directions","enquiry":"Event enquiry","reservations":"Room reservations"}
   }
 }

@@ -1,10 +1,11 @@
 import { ROOMS, type Localized } from "./rooms";
 
-export type NavKey = "stay" | "dining" | "events" | "discover" | "story" | "contact";
+export type NavKey = "home" | "stay" | "dining" | "events" | "discover" | "story" | "contact";
 export type MenuItem = { href: string; label: Localized };
 export type NavLink = { key: NavKey; href: string; menu?: MenuItem[] };
 
 export const NAV_LINKS: NavLink[] = [
+  { key: "home", href: "/" },
   {
     key: "stay",
     href: "/stay",
